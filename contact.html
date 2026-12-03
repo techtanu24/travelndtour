@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tell WanderWay where you would like to go. Get in touch to start planning your next meaningful trip.">
+  <title>Contact – WanderWay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="WanderWay home"><span class="brand-mark">W</span><span>Wander<span class="brand-light">Way</span><small>EXPLORE THE WORLD</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="nav-links"><a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="packages.html">Packages</a><a href="about.html">About</a><a href="signin.html">Sign in</a><a href="register.html">Register</a><a class="nav-contact active" href="contact.html">Contact us <span aria-hidden="true">↗</span></a></div>
+  </nav></header>
+  <main>
+    <section class="page-hero contact-hero"><div class="page-hero-overlay"></div><div class="container page-hero-content"><p class="eyebrow eyebrow-light">LET’S MAKE A PLAN</p><h1>Your next trip<br>starts with <em>hello.</em></h1><p>Big idea or just-beginning-to-dream, we’d love to hear from you.</p></div></section>
+    <section class="section container contact-section">
+      <div class="contact-aside"><p class="eyebrow">WE’RE ALL EARS</p><h2>Tell us what<br>you’re dreaming of.</h2><p>Share where you’d like to go, when you’re thinking of traveling, and what kind of trip you enjoy. A real person from our team will usually reply within one business day.</p>
+        <div class="contact-detail"><span class="detail-icon" aria-hidden="true">✉</span><div><small>EMAIL US</small><a href="mailto:hello@wanderway.example">hello@wanderway.example</a></div></div>
+        <div class="contact-detail"><span class="detail-icon" aria-hidden="true">◷</span><div><small>WHEN WE’RE HERE</small><span>Monday–Friday, 9am–6pm</span></div></div>
+        <div class="contact-detail"><span class="detail-icon" aria-hidden="true">⌖</span><div><small>FIND US</small><span>Brooklyn, New York · Working everywhere</span></div></div>
+        <p class="contact-tip"><strong>A helpful starting point</strong><br>Include your ideal dates, group size, rough budget, and anything you’d love to experience. We’ll take it from there.</p>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row"><div class="form-field"><label for="full-name">Full name <span>*</span></label><input id="full-name" name="name" type="text" placeholder="How should we address you?" autocomplete="name" required></div><div class="form-field"><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div></div>
+        <div class="form-field"><label for="destination">Destination of interest</label><select id="destination" name="destination"><option value="">I’m open to ideas</option><option>Italy</option><option>Bali</option><option>Switzerland</option><option>France</option><option>India</option><option>Kenya</option><option>Somewhere else</option></select></div>
+        <div class="form-field"><label for="message">Tell us a little more <span>*</span></label><textarea id="message" name="message" rows="5" placeholder="What kind of trip are you imagining?" required></textarea></div>
+        <p class="form-note">Fields marked <span>*</span> are required.</p>
+        <button class="button button-navy" type="submit">Send your note <span aria-hidden="true">↗</span></button>
+        <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="contact-note"><div class="container"><p>“The journey is the destination.”</p><span>— A good reminder to enjoy the planning, too.</span></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main">
+    <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark">W</span><span>Wander<span class="brand-light">Way</span><small>EXPLORE THE WORLD</small></span></a><p>Go a little further.<br>Come back a little changed.</p></div>
+    <div class="footer-column"><h3>Explore</h3><a href="destinations.html">Destinations</a><a href="packages.html">Travel packages</a><a href="about.html">Our story</a></div><div class="footer-column"><h3>Say hello</h3><a href="contact.html">Get in touch</a><a href="mailto:hello@wanderway.example">hello@wanderway.example</a><span>Mon–Fri, 9am–6pm</span></div><div class="footer-column footer-social"><h3>Follow along</h3><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div>
+  </div><div class="container footer-bottom"><span>© 2026 WanderWay Travel Co.</span><span>Made for the love of going places.</span></div></footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
